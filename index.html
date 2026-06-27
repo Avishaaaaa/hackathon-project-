@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mood Travel Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<h1>🌍 AI Mood Travel Planner</h1>
+<p>Your Personalized AI Travel Companion</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<label>Destination</label>
+<input type="text" id="destination" placeholder="Goa">
+
+<label>Budget (₹)</label>
+<input type="number" id="budget" placeholder="15000">
+
+<label>Number of Days</label>
+<input type="number" id="days" placeholder="3">
+
+<label>Travel Companion</label>
+
+<select id="companion">
+
+<option>Solo</option>
+
+<option>Friends</option>
+
+<option>Family</option>
+
+<option>Couple</option>
+
+</select>
+
+<label>Your Mood</label>
+
+<select id="mood">
+
+<option>Relaxed 😌</option>
+
+<option>Adventure 😎</option>
+
+<option>lovely ❤️</option>
+
+<option>Family Time 👨‍👩‍👧</option>
+
+<option>Workation 💻</option>
+
+<option>Stressed 😔</option>
+
+</select>
+
+<button onclick="generateTrip()">
+
+Generate AI Trip
+
+</button>
+
+</div>
+
+<div class="weather">
+
+<h2>🌦 Weather</h2>
+
+<div id="weatherResult">
+
+Weather will appear here.
+
+</div>
+
+</div>
+
+<div class="result">
+
+    <h2> AI Travel Plan</h2>
+
+    <div class="buttons">
+
+        <button onclick="copyTrip()">📋 Copy Plan</button>
+
+        <button onclick="downloadTrip()">⬇ Download Plan</button>
+
+        <button onclick="openMap()">🗺 Open in Google Maps</button>
+
+    </div>
+
+    <!-- Loading Message -->
+    <div id="loader" style="display:none;">
+        <h3>⏳ Generating your AI Trip...</h3>
+    </div>
+
+    <!-- AI Output -->
+    <div id="aiResult">
+        Your personalized trip will appear here.
+    </div>
+
+</div>
+
+<script src="config.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
